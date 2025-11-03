@@ -1,15 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const mysql = require('mysql');
-
-// ✅ Connection pool
-const pool = mysql.createPool({
-  host: "database-1.cd8cm06komlb.eu-north-1.rds.amazonaws.com",
-  user: "aswathy80",
-  password: "aOfI2CO6Cdmg0H6NkDAI",
-  database: "db_careerapplication",
-  connectionLimit: 10,
-});
+var pool = require('../database/db');
 
 // ✅ POST route
 router.post('/', (req, res) => {

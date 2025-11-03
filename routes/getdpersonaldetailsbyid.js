@@ -1,13 +1,6 @@
 var express = require('express');
 var router = express.Router();
-var mysql = require('mysql');
-
-var con = mysql.createConnection({
-host: "database-1.cd8cm06komlb.eu-north-1.rds.amazonaws.com",
-user: "aswathy80",
-password: "aOfI2CO6Cdmg0H6NkDAI",
-database: "db_careerapplication"
-});
+var con = require('../database/db');
  
 router.post('/', (req, res, next) => { 
     let typeid = req.body.typeid; 

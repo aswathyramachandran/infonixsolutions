@@ -3,7 +3,6 @@ var path = require('path');
 var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 var cors = require('cors');
-
 var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 var reportdatewise=require('./routes/reportdatewise');
@@ -14,6 +13,8 @@ var Personaldata=require('./routes/Personaldata');
 var upload=require('./routes/upload');
 var login=require('./routes/login');
 var getApplicationById=require('./routes/getApplicationById');
+var advancedreportsearch=require('./routes/advancedreportsearch');
+var getalldata=require('./routes/getalldata');
 
 var app = express();
 app.use(cors());
@@ -34,5 +35,7 @@ app.use('/Personaldata',Personaldata);
 app.use('/upload',upload);
 app.use('/login',login);
 app.use('/getApplicationById',getApplicationById);
+app.use('/advancedreportsearch',advancedreportsearch);
+app.use('/getalldata',getalldata);
 
 module.exports = app;
